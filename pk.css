@@ -1,0 +1,47 @@
+body{
+    background:#fafafa;
+    font-family:arial,sans-serif;
+    margin:0;
+    padding:0;
+    display:flex;
+    justify-content:center;
+    height:100vh;
+    align-items: center;
+}
+.pk{
+     background-color:#fff;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0,1);
+    width: 300px;
+    text-align: center;
+}
+.pk input{
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+.pk button{
+    width: 50%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: rgb(red, green, blue);
+    transition: background 0.3s ease;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+.pk button:hover{
+    background-color: rgb(red, green, blue);
+}
+label{
+    font-size: 25px;
+    float:left;
+}
+#pk{
+    height: 100px;
+
+}
